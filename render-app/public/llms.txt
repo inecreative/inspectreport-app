@@ -2,6 +2,8 @@
 
 > AI home inspection report software for US home inspectors. Upload site photos, add short notes, and get a structured inspection report with severity badges, repair-cost estimates, and PDF export.
 
+> For the full documentation — product details plus the full text of every blog guide — see https://inspect-report.com/llms-full.txt
+
 ## What it does
 - Turns photos + short field notes into a structured inspection report
 - Severity badges on every finding
