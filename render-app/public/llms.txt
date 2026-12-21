@@ -36,6 +36,7 @@
 
 ## Blog (guides and comparisons, prices checked against vendor pages)
 - Blog index: https://inspect-report.com/blog
+- Crawl space inspections — what inspectors look for, and why the photos matter: https://inspect-report.com/blog/crawl-space-inspection-what-inspectors-look-for
 - For tile and flooring pros — how to write an estimate customers approve faster: https://inspect-report.com/blog/tile-flooring-estimate-customers-approve-faster
 - Home inspection report software that also writes job reports and estimates — why one tool beats three: https://inspect-report.com/blog/home-inspection-report-software-job-reports-estimates
 - How to photograph home inspection findings so clients actually understand them: https://inspect-report.com/blog/photograph-home-inspection-findings
